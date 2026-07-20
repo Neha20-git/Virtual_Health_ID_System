@@ -1,0 +1,5 @@
+/* Simple styling and bootstrap fallback */
+body{font-family:Arial,Helvetica,sans-serif;margin:20px;background:#f7f7f7}
+.container{max-width:920px;margin:0 auto;background:#fff;padding:20px;box-shadow:0 2px 6px rgba(0,0,0,.05)}
+.nav{margin-bottom:18px}
+.card{border:1px solid #eee;padding:12px;margin-bottom:12px}
